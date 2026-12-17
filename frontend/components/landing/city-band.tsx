@@ -7,7 +7,7 @@ import { WARD_CENTROIDS } from '@/lib/ward-names'
 import { DEMAND_COLORS } from '@/lib/map-theme'
 
 // Plain canvas, no map library: 24 real ward outlines (27 KB) coloured by the simulated demand for
-// each hour, and three units easing toward the busiest wards. Static frame under reduced motion and
+// each hour, and eight units easing toward the busiest wards. Static frame under reduced motion and
 // on small screens; paused while off-screen.
 // Same demand colours as the live map (lib/map-theme.ts), so the landing never drifts from the app.
 const RAMP = [DEMAND_COLORS.low, DEMAND_COLORS.moderate, DEMAND_COLORS.high, DEMAND_COLORS['very-high']]
@@ -47,7 +47,7 @@ export default function CityBand({ kpis, hospitalLabel }: { kpis: HeroKpis; hosp
     let visible = true
     let stopped = false
     const still = matchMedia('(prefers-reduced-motion: reduce)').matches || innerWidth < 760
-    const units = topWards(18, 3).map((c) => ({ lat: c.lat, lng: c.lng }))
+    const units = topWards(18, 8).map((c) => ({ lat: c.lat, lng: c.lng }))
     let shownHour = -1
 
     const bounds = { minLat: 18.89, maxLat: 19.28, minLng: 72.77, maxLng: 72.99 }

@@ -22,4 +22,4 @@ Every number on the landing page is either from a source below or produced by th
 
 ## Produced by the app (labelled "Simulated" on the page)
 
-- Before and after response times per ward for one example hospital at Parel with 3 units at 18:00 (`frontend/lib/landing-impact.json`). It was generated with the backend planner (`_compute_plan`) on the project's simulated ward demand data. "Before" means all units waiting at the hospital.
+- Before and after response times per ward for one example hospital at Parel (KEM, 19.0022, 72.8424) with 8 units (3 ALS, 5 BLS), 15 km radius, 2 km spacing, at 18:00 (`frontend/lib/landing-impact.json`). It was generated with the backend planner (`_compute_plan`) on the project's simulated ward demand data. "Before" means all units waiting at the hospital.
