@@ -60,8 +60,8 @@ export default function TeamPage() {
             <p>
               In Mumbai, ambulances usually wait at a hospital or depot between calls, while emergencies move across the city through
               the day. {APP_NAME} estimates where demand is likely to be highest in each of the city&apos;s 24 wards, hour by hour, and
-              recommends where each ambulance should wait. In our simulation of an evening at Parel, that cut the average response
-              time from 29 to about 20 minutes. Our goal is simple: the right ambulance in the right place at the right time.
+              recommends where each ambulance should wait. In our simulation of an 8-ambulance fleet at Parel, that cut the average
+              response time from 32.5 to 12.5 minutes. Our goal is simple: the right ambulance in the right place at the right time.
             </p>
             <p className="team-note">Built by two students in Mumbai, with guidance from our supervisor.</p>
             <ul className="team-grid">

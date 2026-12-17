@@ -80,7 +80,7 @@ export default function Landing() {
             <div className="band-text">
               <h1 id="lead" className="lead-title">Ambulances in the right place before the call comes in</h1>
               <p className="lead-sub">
-                In a simulated evening at Parel, staging 3 units by ward demand cut the average response from {k.avg_response_min.before.toFixed(1)} to{' '}
+                In a simulated fleet of 8 ambulances at Parel, staging units by ward demand cut the average response from {k.avg_response_min.before.toFixed(1)} to{' '}
                 {k.avg_response_min.after.toFixed(1)} minutes.
               </p>
               <div className="band-actions">
@@ -88,7 +88,7 @@ export default function Landing() {
                 <a href="#impact" className="btn">See the Parel simulation</a>
               </div>
             </div>
-            <CityBand kpis={k} hospitalLabel="3 units at Parel" />
+            <CityBand kpis={k} hospitalLabel="8 units at Parel" />
           </div>
         </section>
 
@@ -126,8 +126,8 @@ export default function Landing() {
             <div className="story-text">
               <ImpactChart />
               <p>
-                With three units all waiting at the hospital, {Math.round(k.demand_within_20_min_pct.before ?? 0)}% of the city&apos;s predicted
-                demand at 18:00 is within 20 minutes. Staged across three wards, {Math.round(k.demand_within_20_min_pct.after ?? 0)}% is, and{' '}
+                With all eight units waiting at the hospital, {Math.round(k.demand_within_20_min_pct.before ?? 0)}% of the city&apos;s predicted
+                demand at 18:00 is within 20 minutes. Staged across the city, {Math.round(k.demand_within_20_min_pct.after ?? 0)}% is, and{' '}
                 {k.wards_covered_20_min.after} of {k.wards_covered_20_min.total} wards are within 20 minutes instead of{' '}
                 {k.wards_covered_20_min.before}. These numbers come from simulated demand, not recorded calls.
               </p>
